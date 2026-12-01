@@ -1,6 +1,7 @@
 <<<<<<< HEAD
 # Proactive Insights Testing – 101
 
+
 Compact FastAPI + SQLite sample shop application for repository scanning and test-generation validation. This is a demo fixture, not production-ready commerce software.
 
 ## Features
